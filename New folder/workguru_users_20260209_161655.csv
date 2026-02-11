@@ -1,0 +1,11 @@
+billingRate,emailAddress,fullName,hourlyRate,id,isActive,name,payrollId,surname,userName
+,092eed576fc24b2f88c9fd464da3cddb@noreply.com,092eed576fc24b2f88c9fd464da3cddb workguru timesheet integration demo,0.0,17671,True,092eed576fc24b2f88c9fd464da3cddb,,workguru timesheet integration demo,092eed576fc24b2f88c9fd464da3cddb
+,184f1353993d46bba2947e7b4641eca8@noreply.com,184f1353993d46bba2947e7b4641eca8 Purchase Order Handling,0.0,17949,True,184f1353993d46bba2947e7b4641eca8,,Purchase Order Handling,184f1353993d46bba2947e7b4641eca8
+,7a5842a3a529422293ddefcf48697860@noreply.com,7a5842a3a529422293ddefcf48697860 IW-WLP-LogicApp-Sandbox-2024,0.0,10148,True,7a5842a3a529422293ddefcf48697860,,IW-WLP-LogicApp-Sandbox-2024,7a5842a3a529422293ddefcf48697860
+,adam.hugill@waterlineprojects.com,Adam Hugill,0.0,17737,True,Adam,,Hugill,adam.hugill@waterlineprojects.com
+0.0,amanda.m@waterlineprojects.com,Amanda McKenzie,0.0,8756,False,Amanda,,McKenzie,amanda.m@waterlineprojects.com
+175.0,amar.v@waterlineprojects.com,Amar Velic,81.07,8757,False,Amar,Mechanical,Velic,amar.v@waterlineprojects.com
+0.0,arian.david@set-up-my-business.com.au,Arian David,0.0,8758,False,Arian,,David,arian.david@set-up-my-business.com.au
+0.0,bea@set-up-my-business.com.au,Bea Dy-Liacco,0.0,8759,False,Bea,,Dy-Liacco,bea@set-up-my-business.com.au
+0.0,beck.k@waterlineprojects.com,Beck Keenan,47.95,8760,True,Beck,,Keenan,beck.k@waterlineprojects.com
+140.0,blair.m@waterlineprojects.com,Blair Mohi,49.84,8761,False,Blair,,Mohi,blair.m@waterlineprojects.com

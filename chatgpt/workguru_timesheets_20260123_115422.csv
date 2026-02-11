@@ -1,0 +1,48 @@
+billableLength,client,cost,endTimeDate,endTimeDateTime,finishTime,id,isWeeklyTimesheetEntry,latitude,length,longitude,note,phase,project,projectId,projectManager,projectManagerId,projectNo,startTime,startTimeDateTime,status,task,taskId,user,userId
+2.0,Waterline,0.0,2026-01-23T13:30:00,2026-01-23T13:30:00+00:00,23/01/2026 13:30,12435848,False,,2.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,23/01/2026 11:30,2026-01-23T11:30:00+00:00,Draft,W.3 Internal/Team Meetings,2918577,Shaun Miranda,17643
+2.0,ABI Coating Specialists Pty Ltd,0.0,2026-01-22T13:35:00,2026-01-22T13:35:00+00:00,22/01/2026 13:35,12435863,False,,2.0,,,,2026 Test,1227732,Shaun Miranda,17643,057,22/01/2026 11:35,2026-01-22T11:35:00+00:00,Draft,Task1,5103718,Shaun Miranda,17643
+2.0,Waterline,0.0,2026-01-21T13:05:00,2026-01-21T13:05:00+00:00,21/01/2026 13:05,12422324,False,,2.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,21/01/2026 11:05,2026-01-21T11:05:00+00:00,Draft,W.10 R & D,2918576,Shaun Miranda,17643
+0.0,Waterline,0.0,,,,10012594,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,14/12/2024,2024-12-14T00:00:00+00:00,Draft,W.23 Client Satisfaction,2918566,Beck Keenan,8760
+0.0,Waterline,0.0,,,,10012593,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,13/12/2024,2024-12-13T00:00:00+00:00,Draft,W.23 Client Satisfaction,2918566,Beck Keenan,8760
+5.0,Waterline,0.0,,,,10012590,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,10/12/2024,2024-12-10T00:00:00+00:00,Draft,W.23 Client Satisfaction,2918566,Beck Keenan,8760
+5.0,Waterline,0.0,,,,10012589,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,09/12/2024,2024-12-09T00:00:00+00:00,Draft,W.23 Client Satisfaction,2918566,Beck Keenan,8760
+5.0,Waterline,0.0,,,,10012566,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,05/12/2024,2024-12-05T00:00:00+00:00,Draft,W.27 Admin Support,2918615,Amanda McKenzie,8756
+5.0,Waterline,0.0,,,,10012565,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,04/12/2024,2024-12-04T00:00:00+00:00,Draft,W.27 Admin Support,2918615,Amanda McKenzie,8756
+5.0,Waterline,0.0,,,,10012564,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,03/12/2024,2024-12-03T00:00:00+00:00,Draft,W.27 Admin Support,2918615,Amanda McKenzie,8756
+5.0,Waterline,0.0,,,,10012563,True,,5.0,,,,WLP Internal Cost Centre,676533,Amanda McKenzie,8756,W210678,02/12/2024,2024-12-02T00:00:00+00:00,Draft,W.27 Admin Support,2918615,Amanda McKenzie,8756
+0.5,Broadmeadow Mine,0.0,,,,6750693,True,,0.5,,Budget update and cost approvals to project (accom and flights),,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,28/05/2024,2024-05-28T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+4.5,Broadmeadow Mine,0.0,,,,6750692,True,,4.5,,WRAC Tidy up following facilitation ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,27/05/2024,2024-05-27T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+1.75,Broadmeadow Mine,0.0,,,,6750675,True,,1.75,,,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,24/05/2024,2024-05-24T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+1.0,Broadmeadow Mine,0.0,,,,6750676,True,,1.0,,Review actions and WRAC for finalisation ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,22/05/2024,2024-05-22T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+0.5,Broadmeadow Mine,0.0,,,,6750677,True,,0.5,,Save all files and begin tidy up/sign off sheet etc ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,22/05/2024,2024-05-22T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+1.0,Broadmeadow Mine,0.0,,,,6750678,True,,1.0,,"Create and update budget, progress reporting ",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,21/05/2024,2024-05-21T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+3.5,Broadmeadow Mine,0.0,,,,6750679,True,,3.5,,Facilitation of WRACs and tidy up of documents ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,17/05/2024,2024-05-17T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+4.0,Broadmeadow Mine,0.0,,,,6750680,True,,4.0,,WRAC facilitation ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,16/05/2024,2024-05-16T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+1.0,Broadmeadow Mine,0.0,,,,6750682,True,,1.0,,"Completed WRAC for operation and maintenance of longwall rapid face bolters 
+",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,16/05/2024,2024-05-16T00:00:00+00:00,Draft,DCO2-Document Control,2916121,Mikayla Patterson,8818
+0.25,Broadmeadow Mine,0.0,,,,6750681,True,,0.25,,Locate BMA document for Emma on BMA laptop and forward copy to her at site.,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,16/05/2024,2024-05-16T00:00:00+00:00,Draft,DCO2-Document Control,2916121,Sharlene Green,8836
+12.0,Broadmeadow Mine,0.0,,,,6750683,True,,12.0,,"Travel to Moranbah, facilitate risk assessments, review and finalise documents follow WRACs",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,15/05/2024,2024-05-15T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+0.5,Broadmeadow Mine,0.0,,,,6750684,True,,0.5,,Print documents in preparation for site trip ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,14/05/2024,2024-05-14T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+1.5,Broadmeadow Mine,0.0,,,,6750685,True,,1.5,,"Client call Jono, review documents ",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,14/05/2024,2024-05-14T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Emma Baumann,8781
+8.0,Broadmeadow Mine,0.0,,,,6750686,True,,8.0,,Populated WRAC for Emma's upcoming site visit ,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,10/05/2024,2024-05-10T00:00:00+00:00,Draft,DCO2-Document Control,2916121,Mikayla Patterson,8818
+5.0,Broadmeadow Mine,0.0,,,,6750687,True,,5.0,,"finalization of 
+BRM RAS Operation of Broadmeadow Stores (Warehouse)
+BRM RAS Use of High Pressure Misting Sprays in Longwall for Respirable Dust Control
+BRM RAS Risk of Legionnaires Disease
+BRM RAS LS170, LS190 & UG Grader Upgraded to Low DPM Emission Hino Dry Scrubber Engine Package
+BRM WRAC Operational and Maintenance of HCR2004 (slewable type reeler)
+BRM WRAC Operation and Maintenance of Longwall Rapid Face Bolters
+BRM WRAC Operation and Maintenance of Four (4) Fans at VS2 Shaft
+Fishtank – 
+BRM WRAC Dewatering CV 102 Conveyor 
+Multibolter
+",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,09/05/2024,2024-05-09T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Margot Lowry,9169
+2.25,Broadmeadow Mine,0.0,,,,6750689,True,,2.25,,"*BRM RAS Operation of Broadmeadow Stores (Warehouse)
+*BRM RAS LS170, LS190 & UG Grader Upgraded to Low DPM Emission Hino Dry Scrubber Engine Package
+*BRM WRAC Operation and Maintenance of Four (4) Fans at VS2 Shaft
+*BRM RAS Risk of Legionnaires Disease
+task explanation from EB",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,08/05/2024,2024-05-08T00:00:00+00:00,Draft,ASM2 - Advisor,2916120,Margot Lowry,9169
+0.25,Broadmeadow Mine,0.0,,,,6750688,True,,0.25,,task run down with Emma,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,08/05/2024,2024-05-08T00:00:00+00:00,Draft,DCO2-Document Control,2916121,Mikayla Patterson,8818
+1.0,Broadmeadow Mine,0.0,,,,6750690,True,,1.0,,"Task allocation MP and ML, review documents and discuss WRAC facilitation schedule with Kayven ",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,08/05/2024,2024-05-08T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+1.0,Broadmeadow Mine,0.0,,,,6750691,True,,1.0,,"Review job set up, allocate work, locate previous documents and assign work to be complete. Book travel with Flight Centre ",,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,07/05/2024,2024-05-07T00:00:00+00:00,Draft,PRO2 - Project Coordinator,2916122,Emma Baumann,8781
+0.5,Broadmeadow Mine,0.0,,,,6750674,True,,0.5,,Job Setup,,BRM Operational RA Reviews,676600,Amanda McKenzie,8756,W211976,07/05/2024,2024-05-07T00:00:00+00:00,Draft,W.8 Finance Admin,2916123,Beck Keenan,8760

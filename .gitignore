@@ -1,0 +1,6 @@
+.env
+.graph_refresh_token
+__pycache__/
+*.pyc
+*.pyo
+workguru_*_working.csv

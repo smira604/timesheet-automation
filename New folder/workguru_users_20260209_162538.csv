@@ -1,0 +1,110 @@
+billingRate,emailAddress,fullName,hourlyRate,id,isActive,name,payrollId,surname,userName
+,092eed576fc24b2f88c9fd464da3cddb@noreply.com,092eed576fc24b2f88c9fd464da3cddb workguru timesheet integration demo,0.0,17671,True,092eed576fc24b2f88c9fd464da3cddb,,workguru timesheet integration demo,092eed576fc24b2f88c9fd464da3cddb
+,184f1353993d46bba2947e7b4641eca8@noreply.com,184f1353993d46bba2947e7b4641eca8 Purchase Order Handling,0.0,17949,True,184f1353993d46bba2947e7b4641eca8,,Purchase Order Handling,184f1353993d46bba2947e7b4641eca8
+,7a5842a3a529422293ddefcf48697860@noreply.com,7a5842a3a529422293ddefcf48697860 IW-WLP-LogicApp-Sandbox-2024,0.0,10148,True,7a5842a3a529422293ddefcf48697860,,IW-WLP-LogicApp-Sandbox-2024,7a5842a3a529422293ddefcf48697860
+,adam.hugill@waterlineprojects.com,Adam Hugill,0.0,17737,True,Adam,,Hugill,adam.hugill@waterlineprojects.com
+0.0,amanda.m@waterlineprojects.com,Amanda McKenzie,0.0,8756,False,Amanda,,McKenzie,amanda.m@waterlineprojects.com
+175.0,amar.v@waterlineprojects.com,Amar Velic,81.07,8757,False,Amar,Mechanical,Velic,amar.v@waterlineprojects.com
+0.0,arian.david@set-up-my-business.com.au,Arian David,0.0,8758,False,Arian,,David,arian.david@set-up-my-business.com.au
+0.0,bea@set-up-my-business.com.au,Bea Dy-Liacco,0.0,8759,False,Bea,,Dy-Liacco,bea@set-up-my-business.com.au
+0.0,beck.k@waterlineprojects.com,Beck Keenan,47.95,8760,True,Beck,,Keenan,beck.k@waterlineprojects.com
+140.0,blair.m@waterlineprojects.com,Blair Mohi,49.84,8761,False,Blair,,Mohi,blair.m@waterlineprojects.com
+,blairforce_one@hotmail.com,Blair Mohi ,0.0,10000,False,Blair Mohi,,,blairforce_one@hotmail.com
+175.0,brenton.s@waterlineprojects.com,Brenton Sandford,76.42,8762,False,Brenton,Electrical,Sandford,brenton.s@waterlineprojects.com
+175.0,brian.k@waterlineprojects.com,Brian Kyaw,69.77,8763,True,Brian,Mechanical,Kyaw,brian.k@waterlineprojects.com
+190.0,cam.m@waterlineprojects.com,Cam McClymont,104.09,8764,False,Cam,Mechanical,McClymont,cam.m@waterlineprojects.com
+0.0,cassie.t@waterlineprojects.com,Cassie Twemlow,66.16,8765,False,Cassie,Business Services,Twemlow,cassie.t@waterlineprojects.com
+135.0,Charles.P@waterlineprojects.com,Charles Percy,59.8,8766,False,Charles,Electrical,Percy,Charles.P@waterlineprojects.com
+1.0,chris.M@waterlineprojects.com,Chris Mapleson,83.9,8767,False,Chris,,Mapleson,chris.M@waterlineprojects.com
+200.0,chris.raison@waterlineprojects.com,Chris Raison*,121.44,8768,False,Chris,,Raison*,chris.raison@waterlineprojects.com
+240.0,chris.r@waterlineprojects.com,Chris Ruelcke,112.96,8769,False,Chris,Structural,Ruelcke,chris.r@waterlineprojects.com
+135.0,cody.g@waterlineprojects.com,Cody Gager,55.32,8770,False,Cody,Structural,Gager,cody.g@waterlineprojects.com
+170.0,Connor.q@waterlineprojects.com,Connor Quinn,74.42,8771,False,Connor,Mechanical,Quinn,Connor.q@waterlineprojects.com
+1.0,Cory.H@waterlineprojects.com,Cory Hodges-Neal,59.21,8772,False,Cory,,Hodges-Neal,Cory.H@waterlineprojects.com
+0.0,cyan.o@waterlineprojects.com,Cyan Osborne,0.0,8773,False,Cyan,,Osborne,cyan.o@waterlineprojects.com
+190.0,dan.h@waterlineprojects.com,Dan Harrison,111.3,8774,True,Dan,,Harrison,dan.h@waterlineprojects.com
+0.0,hello@set-up-my-business.com.au,Dan Roggenkamp,0.0,8775,False,Dan,,Roggenkamp,hello@set-up-my-business.com.au
+0.0,daniel.k@waterlineprojects.com,Daniel Kim,0.0,8776,False,Daniel,,Kim,daniel.k@waterlineprojects.com
+200.0,dean.u@waterlineprojects.com,Dean Usher,93.03,8777,False,Dean,Mechanical,Usher,dean.u@waterlineprojects.com
+210.0,derek.n@waterlineprojects.com,Derek Nicol,89.71,8778,False,Derek,Operational Support,Nicol,derek.n@waterlineprojects.com
+200.0,edward.m@waterlineprojects.com,Edward Marshall,93.03,8779,False,Edward,Mechanical,Marshall,edward.m@waterlineprojects.com
+150.0,emma.a@waterlineprojects.com,Emma Allen,59.8,8780,False,Emma,Operational Support,Allen,emma.a@waterlineprojects.com
+150.0,emma.b@waterlineprojects.com,Emma Baumann,76.42,8781,True,Emma,Operational Support,Baumann,emma.b@waterlineprojects.com
+0.0,Evelyn.M@waterlineprojects.com,Evelyn Mejias,69.08,8782,True,Evelyn,Business Services,Mejias,Evelyn.M@waterlineprojects.com
+0.0,fabio.j@waterlineprojects.com,Fabio Jaimes,98.39,8783,False,Fabio,,Jaimes,fabio.j@waterlineprojects.com
+240.0,farbod.m@waterlineprojects.com,Farbod Maher,114.62,8784,False,Farbod,Electrical,Maher,farbod.m@waterlineprojects.com
+135.0,faysal.a@waterlineprojects.com,Faysal Ahmed,55.32,8785,False,Faysal,Electrical,Ahmed,faysal.a@waterlineprojects.com
+200.0,gareth@waterlineprojects.com,Gareth Burby,80.0,8786,False,Gareth,Electrical,Burby,gareth@waterlineprojects.com
+100.0,george.b@waterlineprojects.com,George Bagshaw,38.59,8787,False,George,Operational Support,Bagshaw,george.b@waterlineprojects.com
+150.0,geran.m@waterlineprojects.com,Geran Morgan,63.13,8788,False,Geran,Operational Support,Morgan,geran.m@waterlineprojects.com
+175.0,gerhard.B@waterlineprojects.com,Gerhard Brown,69.77,8789,False,Gerhard,Structural,Brown,gerhard.B@waterlineprojects.com
+175.0,hafiz.u@waterlineprojects.com,Hafiz Umer Farooq,81.4,8790,False,Hafiz,Electrical,Umer Farooq,hafiz.u@waterlineprojects.com
+100.0,harriet.t@waterlineprojects.com,Harriet Tully,38.59,8791,False,Harriet,Mechanical,Tully,harriet.t@waterlineprojects.com
+0.0,Harry.b@waterlineprojects.com,Harry Bailey,32.42,8792,False,Harry,Strategic Growth,Bailey,Harry.b@waterlineprojects.com
+175.0,harry.k@waterlineprojects.com,Harry Kippen,83.06,8793,False,Harry,Mechanical,Kippen,harry.k@waterlineprojects.com
+100.0,ian.m@waterlineprojects.com,Ian Mackie,38.59,8794,False,Ian,Mechanical,Mackie,ian.m@waterlineprojects.com
+175.0,isuru.p@waterlineprojects.com,Isuru Panambarage,73.09,8795,False,Isuru,Electrical,Panambarage,isuru.p@waterlineprojects.com
+0.0,jack.r@waterlineprojects.com,Jack Ryder,55.32,8796,False,Jack,,Ryder,jack.r@waterlineprojects.com
+,jake.j@waterlineprojects.com,Jake Janke ,0.0,10001,False,Jake Janke,,,jake.j@waterlineprojects.com
+150.0,jennifer.p@waterlineprojects.com,Jennifer Padgett,59.8,8797,True,Jennifer,Operational Support,Padgett,jennifer.p@waterlineprojects.com
+190.0,Jessica.S@waterlineprojects.com,Jess Scoins,93.03,8798,False,Jess,Operational Support,Scoins,Jessica.S@waterlineprojects.com
+300.0,john.g@waterlineprojects.com,John Gilley,140.34,8799,True,John,Structural,Gilley,john.g@waterlineprojects.com
+135.0,josef.m@waterlineprojects.com,Josef McBride,50.83,8800,False,Josef,Mechanical,McBride,josef.m@waterlineprojects.com
+0.0,joseph.e@waterlineprojects.com,Joseph Easman,97.02,8801,False,Joseph,,Easman,joseph.e@waterlineprojects.com
+175.0,joseph.l@waterlineprojects.com,Joseph Le,86.38,8802,True,Joseph,Electrical,Le,joseph.l@waterlineprojects.com
+0.0,joseph.s@waterlineprojects.com,Joseph Stoneman,38.42,8803,False,Joseph,Strategic Growth,Stoneman,joseph.s@waterlineprojects.com
+240.0,justin.p@waterlineprojects.com,Justin Pearson,122.93,8804,False,Justin,Mechanical,Pearson,justin.p@waterlineprojects.com
+140.0,Kaelan.d@waterlineprojects.com,Kaelan Desmond,56.48,8805,False,Kaelan,Electrical,Desmond,Kaelan.d@waterlineprojects.com
+150.0,kyla.s@waterlineprojects.com,Kyla Sprecher,64.32,8806,False,Kyla,Operational Support,Sprecher,kyla.s@waterlineprojects.com
+1.0,kylie.d@waterlineprojects.com,Kylie Davey,119.61,8807,True,Kylie,,Davey,kylie.d@waterlineprojects.com
+100.0,kynan.s@waterlineprojects.com,Kynan Shields,38.59,8808,False,Kynan,Mechanical,Shields,kynan.s@waterlineprojects.com
+240.0,laurie@colarra.com.au,Laurie Barra,157.43,8809,False,Laurie,,Barra,laurie@colarra.com.au
+140.0,luca.z@waterlineprojects.com,Luca Zambrelli,55.82,8810,True,Luca,Mechanical,Zambrelli,luca.z@waterlineprojects.com
+,luca.zambrelli@waterlineprojects.com,Luca Zambrelli,0.0,17644,True,Luca,,Zambrelli,luca.zambrelli@waterlineprojects.com
+300.0,luke.m@waterlineprojects.com,Luke Miller,122.93,8811,False,Luke,Electrical,Miller,luke.m@waterlineprojects.com
+150.0,marcus.c@waterlineprojects.com,Marcus Collins,63.13,8812,False,Marcus,Operational Support,Collins,marcus.c@waterlineprojects.com
+0.0,mllowry624@gmail.com,Margaret Lowry,0.0,9168,False,Margaret,,Lowry,mllowry624@gmail.com
+0.0,mlowry624@gmail.com,Margot Lowry,0.0,9169,False,Margot,,Lowry,mlowry624@gmail.com
+190.0,Margot.l@waterlineprojects.com,Margot Lowry,79.74,8813,True,Margot,Operational Support,Lowry,Margot.l@waterlineprojects.com
+170.0,mark.t@waterlineprojects.com,Mark Taurins,78.41,8814,False,Mark,Electrical,Taurins,mark.t@waterlineprojects.com
+240.0,martin.o@waterlineprojects.com,Martin O'Driscoll,122.93,8815,False,Martin,Mechanical,O'Driscoll,martin.o@waterlineprojects.com
+140.0,melanie.m@waterlineprojects.com,Melanie Mason,59.8,8816,False,Melanie,Operational Support,Mason,melanie.m@waterlineprojects.com
+200.0,Michael.r@waterlineprojects.com,Michael Reid,96.35,8817,False,Michael,Electrical,Reid,Michael.r@waterlineprojects.com
+150.0,mikayla.p@waterlineprojects.com,Mikayla Patterson,59.8,8818,False,Mikayla,,Patterson,mikayla.p@waterlineprojects.com
+240.0,michael.p@waterlineprojects.com,Mike Price,114.62,8819,False,Mike,Electrical,Price,michael.p@waterlineprojects.com
+240.0,Mitchell.O@waterlineprojects.com,Mitchell O'Dwyer,103.0,8820,True,Mitchell,Mechanical,O'Dwyer,Mitchell.O@waterlineprojects.com
+225.0,Nimesh.n@waterlineprojects.com,Nimesh Naranpanawe,106.32,8821,False,Nimesh,Mechanical,Naranpanawe,Nimesh.n@waterlineprojects.com
+140.0,Oliver.b@waterlineprojects.com,Oliver Burgess,55.82,8822,False,Oliver,Structural,Burgess,Oliver.b@waterlineprojects.com
+100.0,Oliver.h@waterlineprojects.com,Oliver Horwood,38.59,8823,False,Oliver,Structural,Horwood,Oliver.h@waterlineprojects.com
+240.0,oliver.l@waterlineprojects.com,Oliver Lee,105.65,8824,True,Oliver,Electrical,Lee,oliver.l@waterlineprojects.com
+0.0,omokhoa.agbagbara@integration.works,Omokhoa Agbagbara,0.0,8825,False,Omokhoa,,Agbagbara,omokhoa.agbagbara@integration.works
+,integration.projects@integration.works,Omokhoa Agbagbara,0.0,10146,True,Omokhoa,,Agbagbara,integration.projects@integration.works
+0.0,operationalsupport@waterlineprojects.com,Operational Support,0.0,8826,True,Operational,,Support,operationalsupport@waterlineprojects.com
+100.0,oscar.f@waterlineprojects.com,Oscar Florez Barajas,38.43,8827,False,Oscar,Mechanical,Florez Barajas,oscar.f@waterlineprojects.com
+1.0,randall@waterlineprojects.com,Randall Makin,131.76,8828,False,Randall,,Makin,randall@waterlineprojects.com
+135.0,reece.p@waterlineprojects.com,Reece Pene,50.83,8829,False,Reece,Electrical,Pene,reece.p@waterlineprojects.com
+200.0,robert.m@waterlineprojects.com,Rob McHattie,106.32,8830,False,Rob,,McHattie,robert.m@waterlineprojects.com
+,robmchattie053@gmail.com,Rob McHattie ,0.0,10002,False,Rob McHattie,,,robmchattie053@gmail.com
+0.0,rohan.k@waterlineprojects.com,Rohan Kemp,0.0,8831,False,Rohan,,Kemp,rohan.k@waterlineprojects.com
+0.0,ryan.l@waterlineprojects.com,Ryan Lawson,99.7,8832,False,Ryan,,Lawson,ryan.l@waterlineprojects.com
+200.0,scott.h@waterlineprojects.com,Scott Howard,104.99,8833,False,Scott,Electrical,Howard,scott.h@waterlineprojects.com
+300.0,seb.g@waterlineprojects.com,Seb Gorrell,130.0,8834,True,Seb,Electrical,Gorrell,seb.g@waterlineprojects.com
+200.0,sergey.l@waterlineprojects.com,Sergey Lugovoy,105.65,8835,False,Sergey,Electrical,Lugovoy,sergey.l@waterlineprojects.com
+150.0,sharlene.g@waterlineprojects.com,Sharlene Green,66.45,8836,True,Sharlene,Operational Support,Green,sharlene.g@waterlineprojects.com
+100.0,shaun.h@waterlineprojects.com,Shaun Harris,38.59,8837,False,Shaun,Electrical,Harris,shaun.h@waterlineprojects.com
+,shaun.miranda@waterlineprojects.com,Shaun Miranda,0.0,17643,True,Shaun,,Miranda,shaun.miranda@waterlineprojects.com
+140.0,sholeh.v@waterlineprojects.com,Sholeh Vazirzadeh,47.79,8838,False,Sholeh,Electrical,Vazirzadeh,sholeh.v@waterlineprojects.com
+240.0,simon.b@waterlineprojects.com,Simon Barber,99.67,8839,False,Simon,Mechanical,Barber,simon.b@waterlineprojects.com
+300.0,steven.c@waterlineprojects.com,Steven Cheyne,139.54,8840,True,Steven,,Cheyne,steven.c@waterlineprojects.com
+,cheyney13@hotmail.com,Steven Cheyne ,0.0,10003,False,Steven Cheyne,,,cheyney13@hotmail.com
+200.0,symon.h@waterlineprojects.com,Symon Hope,93.03,8841,True,Symon,Electrical,Hope,symon.h@waterlineprojects.com
+300.0,tom.b@waterlineprojects.com,Thomas Barber,132.9,8842,False,Thomas,Mechanical,Barber,tom.b@waterlineprojects.com
+135.0,tim.p@waterlineprojects.com,Tim Power,59.8,8843,False,Tim,Mechanical,Power,tim.p@waterlineprojects.com
+300.0,tim.s@waterlineprojects.com,Tim Strong,159.48,8844,False,Tim,Corporate,Strong,tim.s@waterlineprojects.com
+100.0,Tim.c@waterlineprojects.com,Timothy Clarke,38.59,8845,True,Timothy,Mechanical,Clarke,Tim.c@waterlineprojects.com
+135.0,tom.a@waterlineprojects.com,Tom Alexander,46.81,8846,False,Tom,Mechanical,Alexander,tom.a@waterlineprojects.com
+200.0,trent.t@waterlineprojects.com,Trent Talbot,106.32,8847,False,Trent,Structural,Talbot,trent.t@waterlineprojects.com
+225.0,warren.s@waterlineprojects.com,Warren Sweeney,112.96,8848,True,Warren,Electrical,Sweeney,warren.s@waterlineprojects.com
+100.0,William.c@waterlineprojects.com,William Clarke,38.59,8849,True,William,Operational Support,Clarke,William.c@waterlineprojects.com
+175.0,william.K@waterlineprojects.com,William Kraak,76.42,8850,False,William,Mechanical,Kraak,william.K@waterlineprojects.com
+0.0,wlp.db@waterlineprojects.com,WLP Dashboard,1.0,8851,False,WLP,,Dashboard,wlp.db@waterlineprojects.com
